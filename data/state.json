@@ -1,15 +1,15 @@
 {
   "historyBuiltAt": "2026-11-29",
-  "cursor": "/api/v1/feed/773024c8-8fc2-4ce4-b577-12cbfe37a2d5",
-  "lastRun": "2026-11-30T16:34:40.992Z",
+  "cursor": "/api/v1/feed/eba9022c-e927-402c-92b0-93e4d21f009f",
+  "lastRun": "2026-12-01T23:27:50.139Z",
   "lastRunStats": {
     "mode": "incremental",
     "pages": 5,
-    "added": 432,
-    "updated": 848,
-    "closed": 739,
+    "added": 587,
+    "updated": 322,
+    "closed": 1562,
     "failed": 0,
-    "stored": 24452,
-    "active": 9815
+    "stored": 25039,
+    "active": 8859
   }
 }
